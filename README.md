@@ -1,4 +1,9 @@
+<img width="1042" height="745" alt="Choosing-Between-Nonlinear-and-Polynomial-Regression--A-Technical-Guide" src="https://github.com/user-attachments/assets/ab6f92b4-f532-4fc4-a07d-184a1b0326a7" />
 # polynomial_regression
+
+![Uploading Choosing-Between-Nonlinear-and-Polynomial-Regression--A-Technical-Guide.webp…]()
+
+
 
 
 [polynomial_reference_readme.md](https://github.com/user-attachments/files/36719164/polynomial_reference_readme.md)
