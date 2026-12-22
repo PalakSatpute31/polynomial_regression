@@ -74,6 +74,3 @@ $$P(x) = x^3 - 3x^2 - x + 3$$
 
 This document uses standard GitHub Flavored Markdown (GFM) with LaTeX math rendering. Feel free to fork, submit issues, or open a pull request to expand sections such as numerical root-finding algorithms or multivariate polynomials.
 
-## License
-
-This project is licensed under the [MIT License](LICENSE).
